@@ -1,6 +1,6 @@
 An English translation of [Mizuki's Juri Blog](http://blog.livedoor.jp/mizuki_0127/) by request of `Synapsse`.
 
-Translation completed with `gemma4-30b-high`. Fighting game terminology sourced from [Infil's Fighting Game Glossary](https://glossary.infil.net/).
+Translation completed with `gemma4-31b-high`. Fighting game terminology sourced from [Infil's Fighting Game Glossary](https://glossary.infil.net/).
 
 Translations verified with `gemini-4-neon-high`.
 
