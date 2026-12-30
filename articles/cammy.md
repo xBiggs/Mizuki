@@ -6,7 +6,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267078.html](http://blog
 
 ## Tips
 
-Midscreen: Ultra 2 connects from low-altitude LK~Divekick - also works as a backdash punish.
+Midscreen: Ultra 2 connects from low-altitude LK\~Divekick - also works as a backdash punish.
 
 Midscreen: Fuhajin Store Ultra 2 can be integrated into combos.
 
@@ -22,7 +22,7 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos.
 
 - **51 frames consumed**: Neutral Jump -> cr.LK
 
-- **52 frames consumed**: Forward Dash -> LK~Pinwheel
+- **52 frames consumed**: Forward Dash -> LK\~Pinwheel
 
 - **53 frames consumed**: Neutral Jump Attack -> st.LK
 
@@ -45,7 +45,7 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos.
 | st.LK | Both Guard Lands Cross-up | Front Guard Lands Cross-up | Front Guard Lands Cross-up | Both Guard Lands Cross-up |
 | st.LP | Front Guard Lands Front | Both Guard Lands Cross-up | Front Guard / Falls in Guard Direction Lands Cross-up | Front Guard hit Front |
 
-## Corner MK~Pinwheel Quickrise
+## Corner MK\~Pinwheel Quickrise
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
@@ -55,7 +55,7 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos.
 
 ✓ For those without Tech, you can handle it by using a jump attack from the above consumption followed by a Neutral Jump -> cr.MP consumption.
 
-## Corner HK~Pinwheel
+## Corner HK\~Pinwheel
 
 - st.LK -> j.LK or j.HK
 
@@ -77,13 +77,13 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos.
 
 ## Midscreen Combos
 
-- MK~Fuhajin Store -> Release hits *Close range only
+- MK\~Fuhajin Store -> Release hits *Close range only
 
-- cr.HP -> MK~Fuhajin Store -> Release hits on wakeup
+- cr.HP -> MK\~Fuhajin Store -> Release hits on wakeup
 
 ## Personal Notes
 
-- cr.HP -> LK~Release -> Slight walk cr.HP
+- cr.HP -> LK\~Release -> Slight walk cr.HP
 
 ## Mid Ultra 2
 

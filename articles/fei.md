@@ -6,7 +6,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267094.html](http://blog
 
 ## Tips
 
-Midscreen: Ultra 2 connects from low-altitude LK~Divekick
+Midscreen: Ultra 2 connects from low-altitude LK\~Divekick
 
 ## Corner Forward Throw
 
@@ -20,7 +20,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick
 
 - **51 frames consumed**: Neutral Jump -> cr.LK
 
-- **52 frames consumed**: Forward Dash -> LK~Pinwheel
+- **52 frames consumed**: Forward Dash -> LK\~Pinwheel
 
 - **53 frames consumed**: Neutral Jump Attack -> st.LK
 
@@ -45,7 +45,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick
 | st.LK | Front Guard Lands Front | Both Guard Lands Cross-up | Front Guard hit Lands Cross-up | Front Guard hit Lands Front |
 | st.LP | Front Guard Lands Front | Both Guard Lands Cross-up | Both Guard / Lands in Guard Direction | Front Guard Lands Front |
 
-## Corner MK~Pinwheel Quickrise
+## Corner MK\~Pinwheel Quickrise
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
@@ -55,7 +55,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick
 
 ✓ For those without Tech, you can handle it by using a jump attack from the above consumption followed by a Neutral Jump -> cr.MP consumption.
 
-## Corner HK~Pinwheel
+## Corner HK\~Pinwheel
 
 - No Tech: nj.HK -> cr.MK -> j.LK
 
@@ -83,18 +83,18 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick
 
 ## Midscreen Combos
 
-- MK~Fuhajin Store -> Release hits
+- MK\~Fuhajin Store -> Release hits
 
-- cr.HP -> MK~Fuhajin Store -> Release hits on wakeup
+- cr.HP -> MK\~Fuhajin Store -> Release hits on wakeup
 
-- MK~Fuhajin Store -> LK~Pinwheel -> Release hits on wakeup
+- MK\~Fuhajin Store -> LK\~Pinwheel -> Release hits on wakeup
 
 ## Air Reset Fuzzy Guard Setups
 
-- Focus Attack Level 2 or more -> Backdash -> Dash -> cl.MP -> Focus Dash -> Back j.MP -> EX~Divekick
+- Focus Attack Level 2 or more -> Backdash -> Dash -> cl.MP -> Focus Dash -> Back j.MP -> EX\~Divekick
 
-In midscreen, even without EX~Divekick, Ultra 2 connects from LK~Divekick
+In midscreen, even without EX\~Divekick, Ultra 2 connects from LK\~Divekick
 
 ## Personal Notes
 
-- Counter-Hit st.MP (Far) -> cr.LK -> MK~Pinwheel
+- Counter-Hit st.MP (Far) -> cr.LK -> MK\~Pinwheel

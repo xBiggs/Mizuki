@@ -6,7 +6,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267091.html](http://blog
 
 ## Tips
 
-Midscreen: Ultra 2 connects from low-altitude LK~Divekick.
+Midscreen: Ultra 2 connects from low-altitude LK\~Divekick.
 
 ## Corner Forward Throw
 
@@ -19,7 +19,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick.
 
 - **51 frames consumed**: Neutral Jump -> cr.LK
 
-- **52 frames consumed**: Forward Dash -> LK~Pinwheel
+- **52 frames consumed**: Forward Dash -> LK\~Pinwheel
 
 ### Feng Shui Engine Frame Kill
 
@@ -40,7 +40,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick.
 | st.LK | Both Guard Lands Cross-up | Both Guard Lands Cross-up | **Unblockable** | Whiff |
 | st.LP | Front Guard hit Lands Front | Both Guard Lands Cross-up | Whiff | Front Guard hit Lands Front |
 
-## Corner MK~Pinwheel Quickrise
+## Corner MK\~Pinwheel Quickrise
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
@@ -49,7 +49,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick.
 
 ✓ For those without Tech, you can handle it by using a jump attack from the above consumption followed by a Neutral Jump -> cr.MP consumption.
 
-## Corner HK~Pinwheel
+## Corner HK\~Pinwheel
 
 - No Tech: nj.HK -> cr.MK -> j.LK or j.HP (Front/Hit Lands Front)
 
@@ -59,7 +59,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick.
 
 ## Safe Jumps
 
-- EX~Pinwheel (Ground hit) -> Forward Jump Attack
+- EX\~Pinwheel (Ground hit) -> Forward Jump Attack
 
 - Midscreen: cr.HK -> Ultra 1 -> Forward Jump Attack 5F safe jump
 
@@ -71,11 +71,11 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick.
 
 - Fuhajin Store -> Fuhajin Store -> Neutral Jump Attack
 
-- EX~Pinwheel (Ground HIT) -> Neutral Jump Attack
+- EX\~Pinwheel (Ground HIT) -> Neutral Jump Attack
 
 - cr.HK -> Ultra 1 -> Neutral Jump Attack 5F safe jump
 
-- Forward Throw -> Fuhajin Store -> Dash -> Neutral Jump Attack 6F safe jump. Option Select cr.MK avoids EX~Q-Bomb.
+- Forward Throw -> Fuhajin Store -> Dash -> Neutral Jump Attack 6F safe jump. Option Select cr.MK avoids EX\~Q-Bomb.
 
 ### Delayed Wakeup
 
@@ -83,12 +83,12 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick.
 
 ## Midscreen Combos
 
-- MK~Fuhajin Store -> Release hits
+- MK\~Fuhajin Store -> Release hits
 
-- cr.HP -> MK~Fuhajin Store -> Release hits on wakeup
+- cr.HP -> MK\~Fuhajin Store -> Release hits on wakeup
 
 ## Personal Notes
 
-- Corner: cr.HP -> LK~Release -> cr.HP connects
+- Corner: cr.HP -> LK\~Release -> cr.HP connects
 
-- Counter-Hit st.MP (Far) -> st.LK -> LK~Pinwheel. MK~Pinwheel hits lightly.
+- Counter-Hit st.MP (Far) -> st.LK -> LK\~Pinwheel. MK\~Pinwheel hits lightly.

@@ -6,7 +6,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267086.html](http://blog
 
 ## Tips
 
-Midscreen: Ultra 2 connects from low-altitude LK~Divekick - also works as a backdash punish.
+Midscreen: Ultra 2 connects from low-altitude LK\~Divekick - also works as a backdash punish.
 
 Midscreen: Fuhajin Store Ultra 2 can be integrated into combos.
 
@@ -22,7 +22,7 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos.
 
 - **51 frames consumed**: Neutral Jump -> cr.LK
 
-- **52 frames consumed**: Forward Dash -> LK~Pinwheel
+- **52 frames consumed**: Forward Dash -> LK\~Pinwheel
 
 - **53 frames consumed**: Neutral Jump Attack -> st.LK
 
@@ -42,10 +42,10 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos.
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
-| Cancel LK~Pinwheel | Front Guard Lands Cross-up | Back Guard Lands Cross-up | Front Guard Lands Cross-up | Whiff |
+| Cancel LK\~Pinwheel | Front Guard Lands Cross-up | Back Guard Lands Cross-up | Front Guard Lands Cross-up | Whiff |
 | st.LK | Front Guard Lands Front | Both Guard Lands Cross-up | Back Guard Lands Cross-up | Front Guard Lands Front |
 
-## Corner MK~Pinwheel Quickrise
+## Corner MK\~Pinwheel Quickrise
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
@@ -53,13 +53,13 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos.
 
 ✓ For those without Tech, you can handle it by using a jump attack from the above consumption followed by a Neutral Jump -> cr.MP consumption.
 
-## Corner HK~Pinwheel
+## Corner HK\~Pinwheel
 
 - No Tech: nj.HK -> st.MP -> j.HK
 
 ## Safe Jumps
 
-- Midscreen: EX~Pinwheel (Ground Hit) -> Forward Jump Attack. 4F safe jump against fastest Tech.
+- Midscreen: EX\~Pinwheel (Ground Hit) -> Forward Jump Attack. 4F safe jump against fastest Tech.
 
 - Midscreen: Ultra 2 -> st.HP (Far) -> Forward Jump Attack (4F safe jump)
 
@@ -67,7 +67,7 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos.
 
 - Forward Throw -> Parry -> Neutral Jump Attack
 
-- EX~Pinwheel (Ground Hit) -> Neutral Jump Attack. 4F safe jump against fastest Tech.
+- EX\~Pinwheel (Ground Hit) -> Neutral Jump Attack. 4F safe jump against fastest Tech.
 
 ### Delayed Wakeup
 
@@ -79,21 +79,21 @@ Against opponent's first hit crouching guard, the situation after Forward Dash x
 
 - Corner: Cross-up j.LK -> cl.MK (1-hit) -> Fuhajin Store -> Ultra 2
 
-- MK~Fuhajin Store -> Release hits
+- MK\~Fuhajin Store -> Release hits
 
-- cr.HP -> LK~Fuhajin Store -> Release hits on wakeup
+- cr.HP -> LK\~Fuhajin Store -> Release hits on wakeup
 
-- MK~Fuhajin Store -> LK~Pinwheel -> Release hits on wakeup
+- MK\~Fuhajin Store -> LK\~Pinwheel -> Release hits on wakeup
 
 ## Air Reset Fuzzy Guard Setups
 
-- Focus Attack Level 2 or more -> Backdash -> Dash -> cl.MP -> Focus Dash -> Back j.MP -> EX~Divekick
+- Focus Attack Level 2 or more -> Backdash -> Dash -> cl.MP -> Focus Dash -> Back j.MP -> EX\~Divekick
 
-*In midscreen, even without EX~Divekick,  MK~Divekick -> Ultra 2 connects.*
+*In midscreen, even without EX\~Divekick,  MK\~Divekick -> Ultra 2 connects.*
 
 ## Personal Notes
 
-- LK~Pinwheel -> Focus Dash -> st.LK -> st.LP -> cr.HP -> HK~Pinwheel
+- LK\~Pinwheel -> Focus Dash -> st.LK -> st.LP -> cr.HP -> HK\~Pinwheel
 
 ## Feng Shui Engine Focus Dash Behind
 

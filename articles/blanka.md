@@ -16,7 +16,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267088.html](http://blog
 
 - **51 frames consumed**: Neutral Jump -> cr.LK
 
-- **52 frames consumed**: Forward Dash -> LK~Pinwheel
+- **52 frames consumed**: Forward Dash -> LK\~Pinwheel
 
 - **53 frames consumed**: Neutral Jump Attack -> st.LK
 
@@ -38,7 +38,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267088.html](http://blog
 | --- | --- | --- | --- | --- |
 | st.LP | Front Guard Lands Front | Both Guard Lands Cross-up | Whiff | Front hit Lands Front |
 
-## Corner MK~Pinwheel Quickrise
+## Corner MK\~Pinwheel Quickrise
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
@@ -46,7 +46,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267088.html](http://blog
 
 ✓ For those without Tech, you can handle it by using a jump attack from the above consumption followed by a Neutral Jump -> cr.MP consumption.
 
-## Corner HK~Pinwheel
+## Corner HK\~Pinwheel
 
 - No Tech: Dash -> Neutral Air Jump -> st.LK -> j.LK
 
@@ -68,16 +68,16 @@ Against opponent's first hit crouching guard, the situation after Forward Dash x
 
 - Corner: Cross-up j.LK -> cl.MK (1-hit) -> Fuhajin Store -> Ultra 2
 
-- MK~Fuhajin Store -> Release hits
+- MK\~Fuhajin Store -> Release hits
 
-- cr.HP -> MK~Fuhajin Store -> Release hits on wakeup
+- cr.HP -> MK\~Fuhajin Store -> Release hits on wakeup
 
-- MK~Fuhajin Store -> LK~Pinwheel -> Release hits on wakeup
+- MK\~Fuhajin Store -> LK\~Pinwheel -> Release hits on wakeup
 
 ## Personal Notes
 
-- LK~Pinwheel -> Focus Dash -> st.LK -> st.LP -> cr.HP -> HK~Pinwheel
+- LK\~Pinwheel -> Focus Dash -> st.LK -> st.LP -> cr.HP -> HK\~Pinwheel
 
-- Corner: cr.HP -> LK~Release -> cr.HP connects
+- Corner: cr.HP -> LK\~Release -> cr.HP connects
 
-- Counter-Hit st.MP (Far) -> st.LK -> MK~Pinwheel
+- Counter-Hit st.MP (Far) -> st.LK -> MK\~Pinwheel

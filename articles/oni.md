@@ -24,7 +24,7 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos.
 
 - **51 frames consumed**: Neutral Jump -> cr.LK
 
-- **52 frames consumed**: Forward Dash -> LK~Pinwheel
+- **52 frames consumed**: Forward Dash -> LK\~Pinwheel
 
 ### Feng Shui Engine Frame Kill
 
@@ -46,7 +46,7 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos.
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
-| Cancel LK~Pinwheel | Both Guard Lands Cross-up | Both Guard Lands Cross-up | Front Guard Lands Cross-up | Whiff |
+| Cancel LK\~Pinwheel | Both Guard Lands Cross-up | Both Guard Lands Cross-up | Front Guard Lands Cross-up | Whiff |
 | st.LK | Front Guard hit Lands Front | Both Guard Lands Cross-up | Whiff | Front Guard hit Lands Front |
 | st.LP | Both Guard Lands Cross-up | Both Guard Lands Cross-up | Whiff | Front Guard Lands Front |
 
@@ -57,7 +57,7 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos.
 | cr.MP | Both Guard Lands Cross-up | Both Guard Lands Cross-up | Front Guard Lands Cross-up | Whiff |
 | Cancel Fuhajin Store -> Forward Dash | Both Guard Lands Cross-up | Both Guard Lands Cross-up | Whiff | Front Guard Lands Front |
 
-## Corner MK~Pinwheel Quickrise
+## Corner MK\~Pinwheel Quickrise
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
@@ -67,9 +67,9 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos.
 
 ✓ For those without Tech, you can handle it by using a jump attack from the above consumption followed by a Neutral Jump -> cr.MP consumption.
 
-Example: MK~Pinwheel -> cr.LK -> Forward Jump -> cr.MP -> j.HK becomes a Front Guard Lands Cross-up for those without Tech.
+Example: MK\~Pinwheel -> cr.LK -> Forward Jump -> cr.MP -> j.HK becomes a Front Guard Lands Cross-up for those without Tech.
 
-## Corner HK~Pinwheel
+## Corner HK\~Pinwheel
 
 - No Tech: nj.HK -> cr.MK -> j.LK (Lands Front)
 
@@ -81,7 +81,7 @@ Example: MK~Pinwheel -> cr.LK -> Forward Jump -> cr.MP -> j.HK becomes a Front G
 
 - Midscreen: cl.MK (1-hit) -> Fuhajin Store -> Kara Fuhajin Store (MP Kara) -> j.HK. 3F position safe jump against fastest Tech.
 
-- Midscreen: cr.MK -> LK~Pinwheel -> MK~Super -> Forward Air Jump -> Fuhajin Store -> j.HK. 3F position safe jump against fastest Tech.
+- Midscreen: cr.MK -> LK\~Pinwheel -> MK\~Super -> Forward Air Jump -> Fuhajin Store -> j.HK. 3F position safe jump against fastest Tech.
 
 ### Delayed Wakeup
 
@@ -91,14 +91,14 @@ Against opponent's first hit crouching guard, the situation after Forward Dash x
 
 ## Midscreen Combos
 
-- LK/MK~Fuhajin Store -> Release hits.
+- LK/MK\~Fuhajin Store -> Release hits.
 
-- j.HK -> cr.HP -> MK~Fuhajin Store -> Release can hit on wakeup; in that case, the situation after Medium Fireball guard with Forward Dash x2 is +2F.
+- j.HK -> cr.HP -> MK\~Fuhajin Store -> Release can hit on wakeup; in that case, the situation after Medium Fireball guard with Forward Dash x2 is +2F.
 
-- At midscreen, MK~Fuhajin Store -> LK~Pinwheel -> Release hits on wakeup, but is even with Forward Dash x2.
+- At midscreen, MK\~Fuhajin Store -> LK\~Pinwheel -> Release hits on wakeup, but is even with Forward Dash x2.
 
 ### Midscreen Ultra 2
 
-- HK~Pinwheel -> FADC -> cl.MK (1-hit) -> Fuhajin Store -> Ultra 2
+- HK\~Pinwheel -> FADC -> cl.MK (1-hit) -> Fuhajin Store -> Ultra 2
 
 - j.HK -> cl.MP -> Fuhajin Store -> Ultra 2 is possible.

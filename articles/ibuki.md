@@ -6,7 +6,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/54988303.html](http://blog
 
 ## Tips
 
-Midscreen: Ultra 2 connects from low-altitude LK~Divekick - also works as a low-altitude Divekick backdash punish.
+Midscreen: Ultra 2 connects from low-altitude LK\~Divekick - also works as a low-altitude Divekick backdash punish.
 
 Midscreen: Fuhajin Store Ultra 2 can be integrated into combos. (Somewhat difficult)
 
@@ -50,7 +50,7 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos. (Somewhat diffic
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
 | Feng Shui Engine | Front Guard Lands Cross-up | Both Guard Lands Cross-up | Front Guard Lands Cross-up | Whiff |
-| Cancel LK~Pinwheel | Both Guard Lands Cross-up | Both Guard Lands Cross-up | Whiff | Front Guard Lands Front |
+| Cancel LK\~Pinwheel | Both Guard Lands Cross-up | Both Guard Lands Cross-up | Whiff | Front Guard Lands Front |
 | st.LK | Both Guard Lands Cross-up | Both Guard Lands Cross-up | Whiff | Front Guard Lands Front |
 | st.LP | Both Guard Lands Cross-up | Both Guard Lands Cross-up | Whiff | Front Guard Lands Front |
 
@@ -60,27 +60,27 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos. (Somewhat diffic
 | --- | --- | --- | --- | --- |
 | Forward Dash | Front Guard Lands Cross-up | Both Guard Lands Cross-up | Front Guard Lands Cross-up | Whiff |
 
-## Corner MK~Pinwheel
+## Corner MK\~Pinwheel
 
 - No Tech: nj.HK -> cr.MK -> j.LK or j.HK
 
-## Corner HK~Pinwheel
+## Corner HK\~Pinwheel
 
 - No Tech: Backdash -> st.HK (Far) -> j.LK or j.HK
 
 ## Super Combo
 
-- Fuhajin Store -> LK~Release -> HK~Super -> nj.HK -> Fuhajin Store -> j.HK
+- Fuhajin Store -> LK\~Release -> HK\~Super -> nj.HK -> Fuhajin Store -> j.HK
 
-- Fuhajin Store -> LK~Release -> HK~Super -> nj.HK -> Fuhajin Store -> j.LK
+- Fuhajin Store -> LK\~Release -> HK\~Super -> nj.HK -> Fuhajin Store -> j.LK
 
-- Fuhajin Store -> LK~Release -> HK~Super -> Backdash -> Forward Air Jump -> Ultra 1 -> j.LK
+- Fuhajin Store -> LK\~Release -> HK\~Super -> Backdash -> Forward Air Jump -> Ultra 1 -> j.LK
 
-- cr.HP -> LK~Pinwheel -> HK~Super -> Forward Air Jump -> Fuhajin Store -> j.HK
+- cr.HP -> LK\~Pinwheel -> HK\~Super -> Forward Air Jump -> Fuhajin Store -> j.HK
 
 ## Safe Jumps
 
-- Midscreen: cr.MK -> LK~Pinwheel -> MK~Super -> Forward Air Jump -> Fuhajin Store -> j.HK
+- Midscreen: cr.MK -> LK\~Pinwheel -> MK\~Super -> Forward Air Jump -> Fuhajin Store -> j.HK
 
 - Midscreen: cr.HK -> Ultra 1 -> Forward Jump Attack 5F safe jump
 
@@ -104,15 +104,15 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos. (Somewhat diffic
 
 ## Midscreen Combos
 
-- LK~Fuhajin Store -> Release hits; cr.HP -> MK~Fuhajin Store -> Release hits on wakeup
+- LK\~Fuhajin Store -> Release hits; cr.HP -> MK\~Fuhajin Store -> Release hits on wakeup
 
-- MK~Fuhajin Store -> LK~Pinwheel -> Release hits on wakeup
+- MK\~Fuhajin Store -> LK\~Pinwheel -> Release hits on wakeup
 
-- Counter-Hit st.MP (Far) -> cr.LK -> LK~Pinwheel *hits lightly if Medium
+- Counter-Hit st.MP (Far) -> cr.LK -> LK\~Pinwheel *hits lightly if Medium
 
 ### Midscreen Ultra 2:
 
-- HK~Pinwheel -> FADC -> cl.MK (1-hit) -> Fuhajin Store -> Ultra 2
+- HK\~Pinwheel -> FADC -> cl.MK (1-hit) -> Fuhajin Store -> Ultra 2
 
 - Corner: Cross-up j.LK -> cl.MK (1-hit) -> Fuhajin Store -> Ultra 2
 

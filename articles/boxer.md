@@ -34,7 +34,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267093.html](http://blog
 | --- | --- | --- | --- | --- |
 | Cancel Fuhajin Store -> Forward Dash | Front Guard Lands Front | Both Guard Lands Cross-up | Whiff | Front Guard Lands Front |
 
-## Corner MK~Pinwheel Quickrise
+## Corner MK\~Pinwheel Quickrise
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
@@ -43,7 +43,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267093.html](http://blog
 
 ✓ For those without Tech, you can handle it by using a jump attack from the above consumption followed by a Neutral Jump -> cr.MP consumption.
 
-## Corner HK~Pinwheel
+## Corner HK\~Pinwheel
 
 - No Tech: nj.HK -> cr.MK -> j.HK
 
@@ -51,7 +51,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267093.html](http://blog
 
 - Midscreen: cr.HK -> Ultra 1 -> Forward Jump Attack 5F safe jump
 
-- Midscreen: During Ultra 1: cr.HK -> LK~Pinwheel -> Neutral Jump Attack 7F safe jump
+- Midscreen: During Ultra 1: cr.HK -> LK\~Pinwheel -> Neutral Jump Attack 7F safe jump
 
 - Midscreen: Ultra 2 -> st.HP (Far) -> Forward Jump Attack (4F safe jump)
 
@@ -61,7 +61,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267093.html](http://blog
 
 - cr.HK -> Ultra 1 -> Neutral Jump Attack 5F safe jump
 
-- During Ultra 1: cr.HK -> LK~Pinwheel -> Neutral Jump Attack 7F safe jump
+- During Ultra 1: cr.HK -> LK\~Pinwheel -> Neutral Jump Attack 7F safe jump
 
 ### Delayed Wakeup
 
@@ -75,17 +75,17 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267093.html](http://blog
 
 The above two combos are possible in midscreen.
 
-- LK~Fuhajin Store -> Release hits
+- LK\~Fuhajin Store -> Release hits
 
-- MK~Fuhajin Store -> LK~Pinwheel -> Release hits on wakeup
+- MK\~Fuhajin Store -> LK\~Pinwheel -> Release hits on wakeup
 
 ## Air Reset Fuzzy Guard Setups
 
-- Focus Attack Level 2 or more -> Backdash -> Dash -> cl.MP -> Focus Dash -> Back j.MP -> EX~Divekick
+- Focus Attack Level 2 or more -> Backdash -> Dash -> cl.MP -> Focus Dash -> Back j.MP -> EX\~Divekick
 
-*In midscreen, even without EX~Divekick, LK~Divekick -> Ultra 2 connects.*
+*In midscreen, even without EX\~Divekick, LK\~Divekick -> Ultra 2 connects.*
 
-- Corner: Focus Attack Level 2 or more -> Dash x2 -> cr.HP -> Back j.MP -> Light or EX~Divekick
+- Corner: Focus Attack Level 2 or more -> Dash x2 -> cr.HP -> Back j.MP -> Light or EX\~Divekick
 
 - Air-to-Air j.MP -> Low pick-up cr.HP -> Back j.MP -> Divekick
 
@@ -93,27 +93,27 @@ The above two combos are possible in midscreen.
 
 ## Wakeup Fuzzy Guard
 
-- Corner Forward Throw -> nj.HK -> LK~Pinwheel -> Back j.MP -> Light or EX~Divekick
+- Corner Forward Throw -> nj.HK -> LK\~Pinwheel -> Back j.MP -> Light or EX\~Divekick
 
-- Ground Combo EX~Pinwheel Finisher (Tech only) -> Fuhajin Store or cr.HP -> Back j.MP -> LK~Divekick or EX~Divekick
+- Ground Combo EX\~Pinwheel Finisher (Tech only) -> Fuhajin Store or cr.HP -> Back j.MP -> LK\~Divekick or EX\~Divekick
 
 Anywhere possible
 
-- cr.HK -> LK~Pinwheel -> j.MP -> Light or EX~Divekick
+- cr.HK -> LK\~Pinwheel -> j.MP -> Light or EX\~Divekick
 
-- Quickrise: MK~Fuhajin Store -> Immediate Release -> Dash x2 -> Rising j.MP -> Divekick
+- Quickrise: MK\~Fuhajin Store -> Immediate Release -> Dash x2 -> Rising j.MP -> Divekick
 
 Without Tech:
 
-- MK~Fuhajin Store -> Immediate Release -> Dash x2 -> LK~Fuhajin Store -> Release -> Rising j.MP
+- MK\~Fuhajin Store -> Immediate Release -> Dash x2 -> LK\~Fuhajin Store -> Release -> Rising j.MP
 
-- Non-Corner: (From cr.MK -> MK~Pinwheel, etc.) MK~Super -> j.HK -> LK~Pinwheel -> Forward Dash -> Rising j.MP
+- Non-Corner: (From cr.MK -> MK\~Pinwheel, etc.) MK\~Super -> j.HK -> LK\~Pinwheel -> Forward Dash -> Rising j.MP
 
-- (From Fuzzy Guard j.MP -> LK~Divekick or Low Divekick, Focus Attack Level 2 Back Dash Divekick, etc.) MK~Super -> Forward Dash -> Wind-Wave Fuhajin Store -> Forward Dash -> LK~Pinwheel -> Rising j.MP
+- (From Fuzzy Guard j.MP -> LK\~Divekick or Low Divekick, Focus Attack Level 2 Back Dash Divekick, etc.) MK\~Super -> Forward Dash -> Wind-Wave Fuhajin Store -> Forward Dash -> LK\~Pinwheel -> Rising j.MP
 
-- LK~Pinwheel -> Focus Dash -> st.LK -> st.LP -> cr.HP -> HK~Pinwheel
+- LK\~Pinwheel -> Focus Dash -> st.LK -> st.LP -> cr.HP -> HK\~Pinwheel
 
-- st.MP (Far) -> st.LK -> LK~Pinwheel. MK~Pinwheel hits lightly.
+- st.MP (Far) -> st.LK -> LK\~Pinwheel. MK\~Pinwheel hits lightly.
 
 ## Feng Shui Engine Focus Dash Behind
 

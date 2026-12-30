@@ -6,7 +6,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/54988681.html](http://blog
 
 ## Tips
 
-Midscreen: Ultra 2 connects from low-altitude LK~Divekick.
+Midscreen: Ultra 2 connects from low-altitude LK\~Divekick.
 
 ## Corner Forward Throw
 
@@ -24,7 +24,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick.
 
 - **51 frames consumed**: Neutral Jump -> cr.LK
 
-- **52 frames consumed**: Forward Dash -> LK~Pinwheel
+- **52 frames consumed**: Forward Dash -> LK\~Pinwheel
 
 - **60 frames consumed**: Fuhajin Store -> Fuhajin Store or Back Dash -> Forward Dash -> cr.LP
 
@@ -48,7 +48,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick.
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
-| Cancel LK~Pinwheel | Front Guard Lands Cross-up | Both Guard Lands Cross-up | Whiff | Whiff |
+| Cancel LK\~Pinwheel | Front Guard Lands Cross-up | Both Guard Lands Cross-up | Whiff | Whiff |
 | st.LK | Front/Hit Lands Front | Both Guard Lands Cross-up | Whiff | Front Guard Lands Front |
 | st.LP | Both Guard Lands Cross-up | Both Guard Lands Cross-up | Whiff | Front Guard Lands Front |
 | Forward Dash | Both Guard Lands Front | Whiff | Whiff | Whiff |
@@ -59,7 +59,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick.
 | --- | --- | --- | --- | --- |
 | st.MP | Front Guard Lands Front | Both Guard Lands Cross-up | Whiff | Whiff |
 
-## Corner MK~Pinwheel Quickrise
+## Corner MK\~Pinwheel Quickrise
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
@@ -80,17 +80,17 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick.
 
 ## Super Combo
 
-- Fuhajin Store -> LK~Release -> HK~Super -> Backdash -> LK~Pinwheel -> j.LK
+- Fuhajin Store -> LK\~Release -> HK\~Super -> Backdash -> LK\~Pinwheel -> j.LK
 
-- Fuhajin Store -> LK~Release -> HK~Super -> Dash x3 -> Ultra 1 -> j.LK
+- Fuhajin Store -> LK\~Release -> HK\~Super -> Dash x3 -> Ultra 1 -> j.LK
 
 ## Safe Jumps
 
-- Midscreen: cr.MK -> LK~Pinwheel -> MK~Super -> Forward Air Jump -> cr.MP -> j.HK
+- Midscreen: cr.MK -> LK\~Pinwheel -> MK\~Super -> Forward Air Jump -> cr.MP -> j.HK
 
 - Midscreen: cr.HK -> Ultra 1 -> Forward Jump Attack 5F safe jump
 
-- Midscreen: HK~Pinwheel -> Forward Dash x2 -> st.LK (Ground 7F safe jump)
+- Midscreen: HK\~Pinwheel -> Forward Dash x2 -> st.LK (Ground 7F safe jump)
 
 - Anywhere: cr.HK -> Forward Dash x2 -> cr.LK (Ground 7F safe jump)
 
@@ -118,19 +118,19 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick.
 
 - Corner: Cross-up j.LK -> cl.MK (1-hit) -> Fuhajin Store -> Ultra 2
 
-- MK~Fuhajin Store -> Release hits
+- MK\~Fuhajin Store -> Release hits
 
-- cr.HP -> MK~Fuhajin Store -> Release hits on wakeup
+- cr.HP -> MK\~Fuhajin Store -> Release hits on wakeup
 
 ## Air Reset Fuzzy Guard Setups
 
-- Focus Attack Level 2 or more -> Backdash -> Dash -> cl.MP -> Focus Dash -> Back j.MP -> LK~Divekick -> Ultra 2
+- Focus Attack Level 2 or more -> Backdash -> Dash -> cl.MP -> Focus Dash -> Back j.MP -> LK\~Divekick -> Ultra 2
 
-- Corner: Focus Attack Level 2 or more -> Backdash -> Slight wait, st.HK (Far) -> Back j.MP -> LK~Divekick -> Ultra 2
+- Corner: Focus Attack Level 2 or more -> Backdash -> Slight wait, st.HK (Far) -> Back j.MP -> LK\~Divekick -> Ultra 2
 
 ## Wakeup Fuzzy Guard
 
-- When self is in corner: Back Throw -> Dash x2 -> j.MP -> LK~Divekick -> Cross-up Ultra 2
+- When self is in corner: Back Throw -> Dash x2 -> j.MP -> LK\~Divekick -> Cross-up Ultra 2
 
 ## Meaty Jab Combos
 

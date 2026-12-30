@@ -6,7 +6,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55268021.html](http://blog
 
 ## Tips
 
-Midscreen: Ultra 2 connects from low-altitude LK~Divekick.
+Midscreen: Ultra 2 connects from low-altitude LK\~Divekick.
 
 ## Corner Forward Throw
 
@@ -17,7 +17,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick.
 
 ### Forward Throw Frame Kill
 
-- **52 frames consumed**: Forward Dash -> LK~Pinwheel
+- **52 frames consumed**: Forward Dash -> LK\~Pinwheel
 
 - **53 frames consumed**: Neutral Jump Attack -> st.LK
 
@@ -43,7 +43,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick.
 | --- | --- | --- | --- | --- |
 | Cancel Fuhajin Store -> Forward Dash | Front Guard Lands Front | Both Guard Lands Cross-up | Both Guard / Lands in Guard Direction | Front Guard Lands Front |
 
-## Corner MK~Pinwheel Quickrise
+## Corner MK\~Pinwheel Quickrise
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
@@ -69,7 +69,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick.
 
 ## Midscreen Combos
 
-- LK/MK~Fuhajin Store -> Release hits.
+- LK/MK\~Fuhajin Store -> Release hits.
 
 From +1 situation, cr.MK can avoid opponent's invincible moves.
 
@@ -79,4 +79,4 @@ For Ultras from close range, you can use maximum distance by Back Dashing.
 
 - In the side case -> Back Dash -> j.HK
 
-- cr.MK -> HK~Pinwheel -> FADC -> st.MK -> Fuhajin Store -> Ultra 2 connects in midscreen.
+- cr.MK -> HK\~Pinwheel -> FADC -> st.MK -> Fuhajin Store -> Ultra 2 connects in midscreen.

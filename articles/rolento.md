@@ -6,7 +6,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55268023.html](http://blog
 
 ## Tips
 
-Midscreen: Ultra 2 connects from low-altitude LK~Divekick.
+Midscreen: Ultra 2 connects from low-altitude LK\~Divekick.
 
 ## Corner Forward Throw
 
@@ -39,7 +39,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick.
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
-| Cancel LK~Pinwheel | Front Guard Lands Cross-up | Both Guard Lands Cross-up | Front Guard Lands Cross-up | Front Guard hit Lands Cross-up |
+| Cancel LK\~Pinwheel | Front Guard Lands Cross-up | Both Guard Lands Cross-up | Front Guard Lands Cross-up | Front Guard hit Lands Cross-up |
 | st.LK | Both Guard Lands Cross-up | Both Guard Lands Cross-up | Both Guard Lands Cross-up | Front Guard hit Lands Cross-up |
 
 ### Delayed Wakeup
@@ -48,7 +48,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick.
 | --- | --- | --- | --- | --- |
 | st.MP | Front Guard Lands Cross-up | Both Guard Lands Cross-up | Front Guard Lands Cross-up | Front Guard hit Lands Cross-up |
 
-## Corner MK~Pinwheel Quickrise
+## Corner MK\~Pinwheel Quickrise
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
@@ -60,7 +60,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick.
 
 - Midscreen: cr.HK -> Ultra 1 -> Forward Jump Attack 5F safe jump
 
-- Midscreen: HK~Pinwheel -> Forward Dash x2 -> st.LK (Ground 7F safe jump)
+- Midscreen: HK\~Pinwheel -> Forward Dash x2 -> st.LK (Ground 7F safe jump)
 
 - Anywhere: cr.HK -> Forward Dash x2 -> cr.LK (Ground 7F safe jump)
 
@@ -80,4 +80,4 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick.
 
 ## Midscreen Combos
 
-- LK/MK~Fuhajin Store -> Release hits.
+- LK/MK\~Fuhajin Store -> Release hits.

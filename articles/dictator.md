@@ -6,7 +6,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267075.html](http://blog
 
 ## Tips
 
-Midscreen: Ultra 2 connects from low-altitude LK~Divekick - also works as a backdash punish.
+Midscreen: Ultra 2 connects from low-altitude LK\~Divekick - also works as a backdash punish.
 
 Midscreen: Fuhajin Store Ultra 2 can be integrated into combos.
 
@@ -29,7 +29,7 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos.
 
 - **51 frames consumed**: Neutral Jump -> cr.LK
 
-- **52 frames consumed**: Forward Dash -> LK~Pinwheel
+- **52 frames consumed**: Forward Dash -> LK\~Pinwheel
 
 ### Feng Shui Engine Frame Kill
 
@@ -53,7 +53,7 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos.
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
-| Cancel LK~Pinwheel | Both Guard Lands Cross-up | Both Guard Lands Cross-up | Front Guard Lands Cross-up | Whiff |
+| Cancel LK\~Pinwheel | Both Guard Lands Cross-up | Both Guard Lands Cross-up | Front Guard Lands Cross-up | Whiff |
 | st.LK | Front Guard Lands Front | Both Guard Lands Cross-up | Back Guard Lands Cross-up | Whiff |
 | st.LP | Both Guard Lands Cross-up | Both Guard Lands Cross-up | Whiff | Front Guard Lands Front |
 
@@ -63,7 +63,7 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos.
 | --- | --- | --- | --- | --- |
 | st.MP | Both Guard Lands Cross-up | Both Guard Lands Cross-up | Front Guard Lands Cross-up | Whiff |
 
-## Corner MK~Pinwheel Quickrise
+## Corner MK\~Pinwheel Quickrise
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
@@ -72,7 +72,7 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos.
 
 ✓ For those without Tech, you can handle it by using a jump attack from the above consumption followed by a Neutral Jump -> cr.MP consumption.
 
-## Corner HK~Pinwheel
+## Corner HK\~Pinwheel
 
 - No Tech: nj.HK -> st.MP -> j.HK
 
@@ -82,13 +82,13 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos.
 
 ## Safe Jumps
 
-- Midscreen: EX~Pinwheel (Ground Hit) -> j.HK
+- Midscreen: EX\~Pinwheel (Ground Hit) -> j.HK
 
 - Midscreen: cr.HK -> Ultra 1 -> Forward Jump Attack 5F safe jump
 
-- Midscreen: During Ultra 1: cr.HK -> LK~Pinwheel -> Neutral Jump Attack 7F safe jump
+- Midscreen: During Ultra 1: cr.HK -> LK\~Pinwheel -> Neutral Jump Attack 7F safe jump
 
-- Midscreen: HK~Pinwheel -> Forward Dash x2 -> st.LK (Ground 7F safe jump)
+- Midscreen: HK\~Pinwheel -> Forward Dash x2 -> st.LK (Ground 7F safe jump)
 
 - Anywhere: cr.HK -> Forward Dash x2 -> cr.LK (Ground 7F safe jump)
 
@@ -100,11 +100,11 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos.
 
 - Fuhajin Store -> Fuhajin Store -> Neutral Jump Attack against fastest Tech. 4F safe jump.
 
-- EX~Pinwheel (Ground Hit) -> Neutral Jump Attack
+- EX\~Pinwheel (Ground Hit) -> Neutral Jump Attack
 
 - cr.HK -> Ultra 1 -> Neutral Jump Attack 5F safe jump
 
-- During Ultra 1: cr.HK -> LK~Pinwheel -> Neutral Jump Attack 7F safe jump
+- During Ultra 1: cr.HK -> LK\~Pinwheel -> Neutral Jump Attack 7F safe jump
 
 ### Delayed Wakeup
 
@@ -118,20 +118,20 @@ Against opponent's first hit crouching guard, the situation after Forward Dash x
 
 The above two combos are possible in midscreen.
 
-- LK~Fuhajin Store -> Release hits
+- LK\~Fuhajin Store -> Release hits
 
-- cr.HP -> MK~Fuhajin Store -> Release hits on wakeup
+- cr.HP -> MK\~Fuhajin Store -> Release hits on wakeup
 
-- MK~Fuhajin Store -> LK~Pinwheel -> Release hits on wakeup
+- MK\~Fuhajin Store -> LK\~Pinwheel -> Release hits on wakeup
 
 ## Air Reset Fuzzy Guard Setups
 
-- Focus Attack Level 2 or more -> Backdash -> Dash -> cl.MP -> Focus Dash -> Back j.MP -> EX~Divekick
+- Focus Attack Level 2 or more -> Backdash -> Dash -> cl.MP -> Focus Dash -> Back j.MP -> EX\~Divekick
 
-*In midscreen, even without EX~Divekick, LK~Divekick -> Ultra 2 connects.*
+*In midscreen, even without EX\~Divekick, LK\~Divekick -> Ultra 2 connects.*
 
-- Corner: Focus Attack Level 2 or more -> Backdash -> Slight wait, st.HK (Far) -> Back Rising j.MP -> LK~Divekick or EX~Divekick -> Ultra 2
+- Corner: Focus Attack Level 2 or more -> Backdash -> Slight wait, st.HK (Far) -> Back Rising j.MP -> LK\~Divekick or EX\~Divekick -> Ultra 2
 
 ## Personal Notes
 
-- Counter-Hit st.MP (Far) -> cr.LK -> MK~Pinwheel
+- Counter-Hit st.MP (Far) -> cr.LK -> MK\~Pinwheel

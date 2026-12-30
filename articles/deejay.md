@@ -16,7 +16,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267080.html](http://blog
 
 - **53 frames consumed**: Neutral Jump Attack -> st.LK
 
-- **54 frames consumed**: LK~Pinwheel -> Forward Dash
+- **54 frames consumed**: LK\~Pinwheel -> Forward Dash
 
 - **55 frames consumed**: Neutral Jump Attack -> cr.LK
 
@@ -26,7 +26,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267080.html](http://blog
 | --- | --- | --- | --- | --- |
 | st.LP | Front Guard Lands Cross-up | Back Guard Lands Cross-up | Front / Misses on Guard | Front hit Lands Front |
 
-## Corner MK~Pinwheel Quickrise
+## Corner MK\~Pinwheel Quickrise
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
@@ -48,21 +48,21 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267080.html](http://blog
 
 ## Midscreen Combos
 
-- MK~Fuhajin Store -> Release hits
-- cr.HP -> MK~Fuhajin Store -> Release hits on wakeup
+- MK\~Fuhajin Store -> Release hits
+- cr.HP -> MK\~Fuhajin Store -> Release hits on wakeup
 
 ## Air Reset Fuzzy Guard Setups
 
-- Focus Attack Level 2 or more -> Backdash -> Dash -> cl.MP -> Focus Dash -> Back j.MP -> EX~Divekick
+- Focus Attack Level 2 or more -> Backdash -> Dash -> cl.MP -> Focus Dash -> Back j.MP -> EX\~Divekick
 
-- Focus Attack Level 3 -> Dash -> nj.LK -> Forward Dash -> Back j.MP -> Light or EX~Divekick
+- Focus Attack Level 3 -> Dash -> nj.LK -> Forward Dash -> Back j.MP -> Light or EX\~Divekick
 
-- Corner: Focus Attack Level 2 or more -> Backdash -> Slight wait, st.HK (Far) -> Back j.MP -> Light or EX~Divekick
+- Corner: Focus Attack Level 2 or more -> Backdash -> Slight wait, st.HK (Far) -> Back j.MP -> Light or EX\~Divekick
 
 ## Personal Notes
 
-- Counter-Hit st.MP (Far) -> st.LK -> MK~Pinwheel
+- Counter-Hit st.MP (Far) -> st.LK -> MK\~Pinwheel
 
 ## Wakeup Fuzzy Guard
 
-- Anywhere possible: Back Throw -> Dash x2 -> j.MP -> EX~Divekick -> Ultra 2
+- Anywhere possible: Back Throw -> Dash x2 -> j.MP -> EX\~Divekick -> Ultra 2

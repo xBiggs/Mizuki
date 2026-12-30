@@ -6,7 +6,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267066.html](http://blog
 
 ## Tips
 
-Midscreen: Ultra 2 connects from low-altitude LK~Divekick - also works as a backdash punish.
+Midscreen: Ultra 2 connects from low-altitude LK\~Divekick - also works as a backdash punish.
 
 ## Corner Forward Throw
 
@@ -24,7 +24,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick - also works as a back
 
 - **51 frames consumed**: Neutral Jump -> cr.LK
 
-- **52 frames consumed**: Forward Dash -> LK~Pinwheel
+- **52 frames consumed**: Forward Dash -> LK\~Pinwheel
 
 ### Feng Shui Engine Frame Kill
 
@@ -56,7 +56,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick - also works as a back
 | st.MP | Front Guard Lands Cross-up | Front Guard Lands Cross-up | **Unblockable** | Whiff |
 | Cancel Fuhajin Store -> Forward Dash | Both Guard / Lands in Guard Direction | Both Guard Lands Cross-up | Both Guard / Lands in Guard Direction | Front Guard Lands Front |
 
-## Corner MK~Pinwheel Quickrise
+## Corner MK\~Pinwheel Quickrise
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
@@ -65,7 +65,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick - also works as a back
 
 ✓ For those without Tech, you can handle it by using a jump attack from the above consumption followed by a Neutral Jump -> cr.MP consumption.
 
-## Corner HK~Pinwheel
+## Corner HK\~Pinwheel
 
 - No Tech: nj.HK -> cr.MK -> j.LK (Lands Front)
 
@@ -79,7 +79,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick - also works as a back
 
 - Midscreen: cr.HK -> Ultra 1 -> Forward Jump Attack 5F safe jump
 
-- Midscreen: HK~Pinwheel -> Forward Dash x2 -> st.LK (Ground 7F safe jump)
+- Midscreen: HK\~Pinwheel -> Forward Dash x2 -> st.LK (Ground 7F safe jump)
 
 - Midscreen: Ultra 2 -> st.HP (Far) -> Forward Jump Attack (4F safe jump)
 
@@ -97,6 +97,6 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick - also works as a back
 
 ## Midscreen Combos
 
-- MK~Fuhajin Store -> Release hits
+- MK\~Fuhajin Store -> Release hits
 
-- MK~Fuhajin Store -> LK~Pinwheel -> Release hits on wakeup
+- MK\~Fuhajin Store -> LK\~Pinwheel -> Release hits on wakeup

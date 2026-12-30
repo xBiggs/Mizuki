@@ -6,7 +6,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55268022.html](http://blog
 
 ## Tips
 
-Midscreen: Ultra 2 connects from low-altitude LK~Divekick.
+Midscreen: Ultra 2 connects from low-altitude LK\~Divekick.
 
 ## Corner Forward Throw
 
@@ -18,7 +18,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick.
 
 ### Forward Throw Frame Kill
 
-- **52 frames consumed**: Forward Dash -> LK~Pinwheel
+- **52 frames consumed**: Forward Dash -> LK\~Pinwheel
 
 - **53 frames consumed**: Neutral Jump Attack -> st.LK
 
@@ -38,7 +38,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick.
 | --- | --- | --- | --- | --- |
 | st.LP | Front Guard Lands Front | Both Guard Lands Cross-up | Whiff | Front Guard Lands Front |
 
-## Corner MK~Pinwheel Quickrise
+## Corner MK\~Pinwheel Quickrise
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
@@ -65,6 +65,6 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick.
 
 ## Midscreen Combos
 
-- LK/MK~Fuhajin Store -> Release hits.
+- LK/MK\~Fuhajin Store -> Release hits.
 
-From HK~Pinwheel in corner, Forward Dash does not result in a cross-up.
+From HK\~Pinwheel in corner, Forward Dash does not result in a cross-up.

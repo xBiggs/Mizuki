@@ -6,7 +6,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267068.html](http://blog
 
 ## Tips
 
-Midscreen: Ultra 2 connects from low-altitude LK~Divekick - also works as a backdash punish.
+Midscreen: Ultra 2 connects from low-altitude LK\~Divekick - also works as a backdash punish.
 
 ## Corner Forward Throw
 
@@ -24,7 +24,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick - also works as a back
 
 - **51 frames consumed**: Neutral Jump -> cr.LK
 
-- **52 frames consumed**: Forward Dash -> LK~Pinwheel
+- **52 frames consumed**: Forward Dash -> LK\~Pinwheel
 
 ### Feng Shui Engine Frame Kill
 
@@ -46,7 +46,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick - also works as a back
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
-| Cancel LK~Pinwheel | Both Guard Lands Cross-up | Front Guard Lands Cross-up | Front / Whiff on Guard | Front hit Lands Front |
+| Cancel LK\~Pinwheel | Both Guard Lands Cross-up | Front Guard Lands Cross-up | Front / Whiff on Guard | Front hit Lands Front |
 | st.LK | Front Guard Lands Front | Whiff | Whiff | Front hit Lands Front |
 | st.LP | Both Guard / Lands in Guard Direction | Both Guard Lands Cross-up | Whiff | Front Guard Lands Front |
 
@@ -57,7 +57,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick - also works as a back
 | st.MP | Both Guard Lands Cross-up | Front Guard Lands Cross-up | Front / Whiff on Guard | Front hit Lands Front |
 | Cancel Fuhajin Store -> Forward Dash | Both Guard / Lands in Guard Direction | Both Guard Lands Cross-up | Whiff | Front Guard Lands Front |
 
-## Corner MK~Pinwheel Quickrise
+## Corner MK\~Pinwheel Quickrise
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
@@ -67,9 +67,9 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick - also works as a back
 
 ✓ For those without Tech, you can handle it by using a jump attack from the above consumption followed by a Neutral Jump -> cr.MP consumption.
 
-Example: MK~Pinwheel -> st.LK -> Forward Jump -> cr.MP -> j.HK becomes a Front Guard Lands Cross-up for those without Tech.
+Example: MK\~Pinwheel -> st.LK -> Forward Jump -> cr.MP -> j.HK becomes a Front Guard Lands Cross-up for those without Tech.
 
-## Corner HK~Pinwheel
+## Corner HK\~Pinwheel
 
 - No Tech: nj.HK -> cr.MK -> j.LK or j.HP (Front/Hit Lands Front)
 
@@ -83,7 +83,7 @@ Example: MK~Pinwheel -> st.LK -> Forward Jump -> cr.MP -> j.HK becomes a Front G
 
 - Midscreen: cr.HK -> Ultra 1 -> Forward Jump Attack 5F safe jump
 
-- Midscreen: HK~Pinwheel -> Forward Dash x2 -> st.LK (Ground 7F safe jump)
+- Midscreen: HK\~Pinwheel -> Forward Dash x2 -> st.LK (Ground 7F safe jump)
 
 - Anywhere: cr.HK -> Forward Dash x2 -> cr.LK (Ground 7F safe jump)
 
@@ -103,14 +103,14 @@ Example: MK~Pinwheel -> st.LK -> Forward Jump -> cr.MP -> j.HK becomes a Front G
 
 - Corner: Cross-up j.LK -> cl.MK (1-hit) -> Fuhajin Store -> Ultra 2
 
-- LK~Fuhajin Store -> Release hits
+- LK\~Fuhajin Store -> Release hits
 
-- cr.HP -> MK~Fuhajin Store -> Immediate Release hits on wakeup
+- cr.HP -> MK\~Fuhajin Store -> Immediate Release hits on wakeup
 
-- MK~Fuhajin Store -> LK~Pinwheel -> Release hits on wakeup
+- MK\~Fuhajin Store -> LK\~Pinwheel -> Release hits on wakeup
 
 ## Personal Notes
 
-- Counter-Hit st.MP (Far) -> st.LK -> LK~Pinwheel. MK~Pinwheel hits lightly.
+- Counter-Hit st.MP (Far) -> st.LK -> LK\~Pinwheel. MK\~Pinwheel hits lightly.
 
-- Forward Throw -> Dash x2 -> st.LP -> nj.HP -> Back j.MP -> EX~Divekick
+- Forward Throw -> Dash x2 -> st.LP -> nj.HP -> Back j.MP -> EX\~Divekick

@@ -20,7 +20,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267092.html](http://blog
 
 - **51 frames consumed**: Neutral Jump -> cr.LK
 
-- **52 frames consumed**: Forward Dash -> LK~Pinwheel
+- **52 frames consumed**: Forward Dash -> LK\~Pinwheel
 
 ### Feng Shui Engine Frame Kill
 
@@ -66,26 +66,26 @@ The above two combos are possible in midscreen.
 
 - Corner: Forward Throw -> Dash x2 -> cr.LK -> nj.HK, then escape j.MP for Fuzzy Guard.
 
-- LK~Fuhajin Store -> Release hits
+- LK\~Fuhajin Store -> Release hits
 
-- MK~Fuhajin Store -> LK~Pinwheel -> Release hits on wakeup
+- MK\~Fuhajin Store -> LK\~Pinwheel -> Release hits on wakeup
 
 ## Air Reset Fuzzy Guard Setups
 
-- Focus Attack Level 2 or more -> Backdash -> Dash -> cl.MP -> Focus Dash -> Back j.MP -> EX~Divekick
+- Focus Attack Level 2 or more -> Backdash -> Dash -> cl.MP -> Focus Dash -> Back j.MP -> EX\~Divekick
 
-*In midscreen, even without EX~Divekick, Ultra 2 connects from LK~Divekick*
+*In midscreen, even without EX\~Divekick, Ultra 2 connects from LK\~Divekick*
 
-- cr.HP -> LK~Release -> j.MP -> Divekick
+- cr.HP -> LK\~Release -> j.MP -> Divekick
 
-- Corner: Focus Attack Level 2 or more -> Backdash -> Slight wait, st.HK (Far) -> Back j.MP -> LK~Divekick
+- Corner: Focus Attack Level 2 or more -> Backdash -> Slight wait, st.HK (Far) -> Back j.MP -> LK\~Divekick
 
 ## Personal Notes
 
-- Counter-Hit st.MP (Far) -> cr.LK -> MK~Pinwheel
+- Counter-Hit st.MP (Far) -> cr.LK -> MK\~Pinwheel
 
-- Corner: j.HK -> st.MP -> LK~Release -> j.MP -> LK~Divekick -> Ultra 2
+- Corner: j.HK -> st.MP -> LK\~Release -> j.MP -> LK\~Divekick -> Ultra 2
 
 - Corner: Above combo from Close cr.HP.
 
-- On Tech: Fuzzy Guard Rising j.MP -> LK~Divekick -> Derivative 2 -> j.MK (**Unblockable**)
+- On Tech: Fuzzy Guard Rising j.MP -> LK\~Divekick -> Derivative 2 -> j.MK (**Unblockable**)

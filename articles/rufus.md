@@ -20,7 +20,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267090.html](http://blog
 
 - **51 frames consumed**: Neutral Jump -> cr.LK
 
-- **52 frames consumed**: Forward Dash -> LK~Pinwheel
+- **52 frames consumed**: Forward Dash -> LK\~Pinwheel
 
 ### Feng Shui Engine Frame Kill
 
@@ -42,7 +42,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267090.html](http://blog
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
-| Cancel LK~Pinwheel | Both Guard Lands Cross-up | Both Guard Lands Cross-up | Back Guard Lands Cross-up | Back Guard Lands Cross-up |
+| Cancel LK\~Pinwheel | Both Guard Lands Cross-up | Both Guard Lands Cross-up | Back Guard Lands Cross-up | Back Guard Lands Cross-up |
 | st.LK | Both Guard / Lands in Guard Direction | Both Guard Lands Cross-up | Front Guard Lands Cross-up | Front Guard hit Lands Cross-up |
 | st.LP | Front Guard Lands Front | Both Guard Lands Cross-up | Both Guard Lands Cross-up | Front Guard hit Lands Cross-up |
 
@@ -52,7 +52,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267090.html](http://blog
 | --- | --- | --- | --- | --- |
 | st.MP | Both Guard Lands Cross-up | Both Guard Lands Cross-up | Back Guard Lands Cross-up | Back Guard Lands Cross-up |
 
-## Corner MK~Pinwheel Quickrise
+## Corner MK\~Pinwheel Quickrise
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
@@ -66,9 +66,9 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267090.html](http://blog
 
 - Midscreen: cr.HK -> Ultra 1 -> Forward Jump Attack 5F safe jump
 
-- Midscreen: During Ultra 1: cr.HK -> LK~Pinwheel -> Neutral Jump Attack 7F safe jump
+- Midscreen: During Ultra 1: cr.HK -> LK\~Pinwheel -> Neutral Jump Attack 7F safe jump
 
-- Midscreen: HK~Pinwheel -> Forward Dash x2 -> st.LK (Ground 7F safe jump)
+- Midscreen: HK\~Pinwheel -> Forward Dash x2 -> st.LK (Ground 7F safe jump)
 
 - Anywhere: cr.HK -> Forward Dash x2 -> cr.LK (Ground 7F safe jump)
 
@@ -80,7 +80,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267090.html](http://blog
 
 - cr.HK -> Ultra 1 -> Neutral Jump Attack 5F safe jump
 
-- During Ultra 1: cr.HK -> LK~Pinwheel -> Neutral Jump Attack 7F safe jump
+- During Ultra 1: cr.HK -> LK\~Pinwheel -> Neutral Jump Attack 7F safe jump
 
 ### Delayed Wakeup
 
@@ -88,21 +88,21 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267090.html](http://blog
 
 ## Midscreen Combos
 
-- MK~Fuhajin Store -> Release hits *Close range only
+- MK\~Fuhajin Store -> Release hits *Close range only
 
-- cr.HP -> MK~Fuhajin Store -> Release hits on wakeup
+- cr.HP -> MK\~Fuhajin Store -> Release hits on wakeup
 
-- MK~Fuhajin Store -> LK~Pinwheel -> Release hits on wakeup
+- MK\~Fuhajin Store -> LK\~Pinwheel -> Release hits on wakeup
 
 ## Air Reset Fuzzy Guard Setups
 
-- Focus Attack Level 2 or more -> Backdash -> Dash -> cl.MP -> Focus Dash -> Back j.MP -> EX~Divekick
+- Focus Attack Level 2 or more -> Backdash -> Dash -> cl.MP -> Focus Dash -> Back j.MP -> EX\~Divekick
 
-*In midscreen, even without EX~Divekick, Ultra 2 connects from LK~Divekick*
+*In midscreen, even without EX\~Divekick, Ultra 2 connects from LK\~Divekick*
 
 - Air-to-Air j.MP -> st.HK (Far) -> j.MP -> Divekick
 
-- Corner: Focus Attack Level 2 or more -> Backdash -> Slight wait, st.HK (Far) -> Back j.MP -> LK~Divekick
+- Corner: Focus Attack Level 2 or more -> Backdash -> Slight wait, st.HK (Far) -> Back j.MP -> LK\~Divekick
 
 - Air-to-Air j.MP -> Low pick-up cr.HP -> Back j.MP -> Divekick
 
@@ -110,14 +110,14 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267090.html](http://blog
 
 ## Wakeup Fuzzy Guard
 
-- cr.HK -> LK~Pinwheel -> j.MP -> EX~Divekick / In corner, LK~Divekick
+- cr.HK -> LK\~Pinwheel -> j.MP -> EX\~Divekick / In corner, LK\~Divekick
 
-- Forward Throw -> Dash x4 -> j.MP -> EX~Divekick / In corner, LK~Divekick
+- Forward Throw -> Dash x4 -> j.MP -> EX\~Divekick / In corner, LK\~Divekick
 
-- Ground Combo EX~Pinwheel Finisher (Tech only) -> Fuhajin Store or cr.HP -> Back j.MP -> LK~Divekick
+- Ground Combo EX\~Pinwheel Finisher (Tech only) -> Fuhajin Store or cr.HP -> Back j.MP -> LK\~Divekick
 
-- (From Fuzzy Guard j.MP -> LK~Divekick or Low Divekick, etc.) MK~Super -> Back Dash -> Forward Air Jump -> Forward Dash x2 -> Rising j.MP.
+- (From Fuzzy Guard j.MP -> LK\~Divekick or Low Divekick, etc.) MK\~Super -> Back Dash -> Forward Air Jump -> Forward Dash x2 -> Rising j.MP.
 
-*If Forward Rising j.MP, LK~Divekick Whiff.*
+*If Forward Rising j.MP, LK\~Divekick Whiff.*
 
-- Counter-Hit st.MP (Far) -> cr.LK -> LK~Pinwheel. MK~Pinwheel hits lightly.
+- Counter-Hit st.MP (Far) -> cr.LK -> LK\~Pinwheel. MK\~Pinwheel hits lightly.

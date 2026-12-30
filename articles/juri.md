@@ -12,7 +12,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267069.html](http://blog
 
 ### Forward Throw Frame Kill
 
-- **52 frames consumed**: Forward Dash -> LK~Pinwheel
+- **52 frames consumed**: Forward Dash -> LK\~Pinwheel
 
 ### Feng Shui Engine Frame Kill
 
@@ -28,7 +28,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267069.html](http://blog
 | --- | --- | --- | --- | --- |
 | st.LP | Front Guard Lands Front | Both Guard Lands Cross-up | Front Guard Lands Cross-up | Front Guard hit Lands Front |
 
-## Corner MK~Pinwheel Quickrise
+## Corner MK\~Pinwheel Quickrise
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267069.html](http://blog
 
 ✓ For those without Tech, you can handle it by using a jump attack from the above consumption followed by a Neutral Jump -> cr.MP consumption.
 
-## Corner HK~Pinwheel
+## Corner HK\~Pinwheel
 
 - No Tech: Dash -> Neutral Air Jump -> st.LK -> j.LK or j.HK
 
@@ -50,7 +50,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267069.html](http://blog
 
 - Midscreen: cr.HK -> Ultra 1 -> Forward Jump Attack 5F safe jump
 
-- Midscreen: HK~Pinwheel -> Forward Dash x2 -> st.LK (Ground 7F safe jump)
+- Midscreen: HK\~Pinwheel -> Forward Dash x2 -> st.LK (Ground 7F safe jump)
 
 - Anywhere: cr.HK -> Forward Dash x2 -> cr.LK (Ground 7F safe jump)
 
@@ -72,16 +72,16 @@ Against opponent's first hit crouching guard, the situation after Forward Dash x
 
 ## Midscreen Combos
 
-- MK~Fuhajin Store -> Release hits
+- MK\~Fuhajin Store -> Release hits
 
-- cr.HP -> MK~Fuhajin -> Release hits on wakeup
+- cr.HP -> MK\~Fuhajin -> Release hits on wakeup
 
-- MK~Fuhajin Store -> LK~Pinwheel -> Release hits on wakeup
+- MK\~Fuhajin Store -> LK\~Pinwheel -> Release hits on wakeup
 
-- Midscreen: st.HP -> MK~Super -> Forward Dash -> MK~Pinwheel -> j.MK (**Unblockable**)
+- Midscreen: st.HP -> MK\~Super -> Forward Dash -> MK\~Pinwheel -> j.MK (**Unblockable**)
 
 ## Personal Notes
 
-- Counter-Hit st.MP (Far) -> cr.LK -> MK~Pinwheel
+- Counter-Hit st.MP (Far) -> cr.LK -> MK\~Pinwheel
 
-- Corner: j.HK -> st.MP -> LK~Release -> j.MP -> EX~Divekick -> Ultra 2
+- Corner: j.HK -> st.MP -> LK\~Release -> j.MP -> EX\~Divekick -> Ultra 2

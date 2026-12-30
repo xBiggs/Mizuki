@@ -6,7 +6,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55268025.html](http://blog
 
 ## Tips
 
-Midscreen: Ultra 2 connects from low-altitude LK~Divekick
+Midscreen: Ultra 2 connects from low-altitude LK\~Divekick
 
 ## Corner Forward Throw
 
@@ -20,7 +20,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick
 
 ### Feng Shui Engine Frame Kill
 
-- **42 frames consumed**: LK~Pinwheel -> Ultra 1
+- **42 frames consumed**: LK\~Pinwheel -> Ultra 1
 
 ### Delayed Wakeup Frame Kill
 
@@ -30,7 +30,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
-| Cancel LK~Pinwheel | Front Guard Lands Cross-up | Both Guard Lands Cross-up | **Unblockable** | Whiff |
+| Cancel LK\~Pinwheel | Front Guard Lands Cross-up | Both Guard Lands Cross-up | **Unblockable** | Whiff |
 
 ### Delayed Wakeup
 
@@ -38,7 +38,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick
 | --- | --- | --- | --- | --- |
 | st.MP | Front Guard Lands Cross-up | Both Guard Lands Cross-up | **Unblockable** | Whiff |
 
-## Corner MK~Pinwheel Quickrise
+## Corner MK\~Pinwheel Quickrise
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
@@ -60,4 +60,4 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick
 
 ## Midscreen Combos
 
-- LK/MK~Fuhajin Store -> Release hits.
+- LK/MK\~Fuhajin Store -> Release hits.

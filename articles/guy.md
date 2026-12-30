@@ -6,7 +6,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267082.html](http://blog
 
 ## Tips
 
-Midscreen: Ultra 2 connects from low-altitude LK~Divekick - also works as a backdash punish.
+Midscreen: Ultra 2 connects from low-altitude LK\~Divekick - also works as a backdash punish.
 
 Midscreen: Fuhajin Store Ultra 2 can be integrated into combos.
 
@@ -39,15 +39,15 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos.
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
-| Cancel LK~Pinwheel | Both Guard Lands Cross-up | Whiff | Back Guard Lands Cross-up | Whiff |
+| Cancel LK\~Pinwheel | Both Guard Lands Cross-up | Whiff | Back Guard Lands Cross-up | Whiff |
 
-## Corner HK~Pinwheel
+## Corner HK\~Pinwheel
 
 - No Tech: nj.HK -> st.MP -> j.LK
 
 ## Safe Jumps
 
-- Midscreen: cr.MK -> LK~Pinwheel -> MK~Super -> Forward Dash x2 -> Fuhajin Store -> j.HK
+- Midscreen: cr.MK -> LK\~Pinwheel -> MK\~Super -> Forward Dash x2 -> Fuhajin Store -> j.HK
 
 - Midscreen: Ultra 2 -> st.HP (Far) -> Forward Jump Attack (4F safe jump)
 
@@ -63,8 +63,8 @@ Jump to connect to Fuzzy Guard must be a 6F safe jump, so you cannot safe jump t
 
 ## Midscreen Combos
 
-- MK~Fuhajin Store -> Release hits
+- MK\~Fuhajin Store -> Release hits
 
-- cr.HP -> MK~Fuhajin Store -> Release hits on wakeup
+- cr.HP -> MK\~Fuhajin Store -> Release hits on wakeup
 
-- MK~Fuhajin Store -> LK~Pinwheel -> Release hits on wakeup
+- MK\~Fuhajin Store -> LK\~Pinwheel -> Release hits on wakeup

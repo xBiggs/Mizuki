@@ -6,7 +6,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55268015.html](http://blog
 
 ## Tips
 
-Midscreen: Ultra 2 connects from low-altitude LK~Divekick
+Midscreen: Ultra 2 connects from low-altitude LK\~Divekick
 
 ## Safe Jumps
 
@@ -28,12 +28,12 @@ Against opponent's first hit crouching guard, the situation after Forward Dash x
 
 ## Midscreen Combos
 
-- MK~Fuhajin Store -> Release hits
+- MK\~Fuhajin Store -> Release hits
 
-- cr.HP -> MK~Fuhajin Store -> Release hits on wakeup
+- cr.HP -> MK\~Fuhajin Store -> Release hits on wakeup
 
-- Fuhajin -> LK~Pinwheel -> Release hits on wakeup
+- Fuhajin -> LK\~Pinwheel -> Release hits on wakeup
 
 ## Personal Notes
 
-- LK~Pinwheel -> Focus Dash -> st.LK -> st.LP -> cr.HP -> HK~Pinwheel
+- LK\~Pinwheel -> Focus Dash -> st.LK -> st.LP -> cr.HP -> HK\~Pinwheel

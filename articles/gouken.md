@@ -17,7 +17,7 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos.
 
 ### Forward Throw Frame Kill
 
-- **52 frames consumed**: Forward Dash -> LK~Pinwheel or Forward Dash -> Forward Dash -> cr.LP
+- **52 frames consumed**: Forward Dash -> LK\~Pinwheel or Forward Dash -> Forward Dash -> cr.LP
 
 - **53 frames consumed**: Neutral Jump Attack -> st.LK or Forward Dash -> cr.HK
 
@@ -33,10 +33,10 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos.
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
-| Cancel LK~Pinwheel | Both Guard Lands Cross-up | Both Guard Lands Cross-up | Back Guard Lands Cross-up | Back Guard Lands Cross-up |
+| Cancel LK\~Pinwheel | Both Guard Lands Cross-up | Both Guard Lands Cross-up | Back Guard Lands Cross-up | Back Guard Lands Cross-up |
 | st.LK | Front Guard Lands Front | Both Guard Lands Cross-up | Front Guard Lands Front | Front Guard Lands Front |
 
-## Corner MK~Pinwheel Quickrise
+## Corner MK\~Pinwheel Quickrise
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
@@ -44,17 +44,17 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos.
 
 ✓ For those without Tech, you can handle it by using a jump attack from the above consumption followed by a Neutral Jump -> cr.MP consumption.
 
-Example: MK~Pinwheel -> cr.LK -> Forward Jump -> cr.MP -> j.HK becomes a Front Guard Lands Cross-up for those without Tech.
+Example: MK\~Pinwheel -> cr.LK -> Forward Jump -> cr.MP -> j.HK becomes a Front Guard Lands Cross-up for those without Tech.
 
-## Corner HK~Pinwheel
+## Corner HK\~Pinwheel
 
 - No Tech: nj.HK -> cr.MK -> j.HK
 
 ## Corner Fuhajin
 
-- LK~Fuhajin Store -> Release -> cr.LK -> j.HK
+- LK\~Fuhajin Store -> Release -> cr.LK -> j.HK
 
-- LK~Fuhajin Store -> Release -> cr.LK -> j.LK (Lands Front)
+- LK\~Fuhajin Store -> Release -> cr.LK -> j.LK (Lands Front)
 
 ## Corner EX Light Fuhajin
 
@@ -64,15 +64,15 @@ Example: MK~Pinwheel -> cr.LK -> Forward Jump -> cr.MP -> j.HK becomes a Front G
 
 ## Super Combo
 
-- Fuhajin Store -> LK~Release -> HK~Super -> Backdash -> j.HK -> Ultra 1 -> j.LK
+- Fuhajin Store -> LK\~Release -> HK\~Super -> Backdash -> j.HK -> Ultra 1 -> j.LK
 
-- Fuhajin Store -> LK~Release -> HK~Super -> Backdash -> j.HK -> Ultra 1 -> j.HK
+- Fuhajin Store -> LK\~Release -> HK\~Super -> Backdash -> j.HK -> Ultra 1 -> j.HK
 
-- cr.HP -> LK~Pinwheel -> HK~Super -> Backdash -> Dash -> LK~Pinwheel -> j.HK
+- cr.HP -> LK\~Pinwheel -> HK\~Super -> Backdash -> Dash -> LK\~Pinwheel -> j.HK
 
 ## Safe Jumps
 
-- Midscreen: cr.MK -> LK~Pinwheel -> MK~Super -> Forward Dash x2 -> st.HP (Far) -> j.HK
+- Midscreen: cr.MK -> LK\~Pinwheel -> MK\~Super -> Forward Dash x2 -> st.HP (Far) -> j.HK
 
 - Midscreen: cr.HK -> Ultra 1 -> Forward Jump Attack 5F safe jump
 
@@ -96,19 +96,19 @@ Example: MK~Pinwheel -> cr.LK -> Forward Jump -> cr.MP -> j.HK becomes a Front G
 
 - Cross-up j.LK -> cl.MK (1-hit) -> Fuhajin Store -> Ultra 2 connects in midscreen.
 
-- MK~Fuhajin Store -> Release hits
+- MK\~Fuhajin Store -> Release hits
 
 ## Air Reset Fuzzy Guard Setups
 
-- cr.HP -> LK~Release -> Focus Dash -> Back j.MP -> Divekick
+- cr.HP -> LK\~Release -> Focus Dash -> Back j.MP -> Divekick
 
 ## Personal Notes
 
-- LK~Pinwheel -> Focus Dash -> st.LK -> st.LP -> cr.HP -> HK~Pinwheel
+- LK\~Pinwheel -> Focus Dash -> st.LK -> st.LP -> cr.HP -> HK\~Pinwheel
 
-- Counter-Hit st.MP (Far) -> cr.LK -> MK~Pinwheel
+- Counter-Hit st.MP (Far) -> cr.LK -> MK\~Pinwheel
 
-- Corner j.HK (Higher hit point) -> cr.HP -> LK~Release -> cr.HP connects
+- Corner j.HK (Higher hit point) -> cr.HP -> LK\~Release -> cr.HP connects
 
 ## Meaty Jab Combos
 

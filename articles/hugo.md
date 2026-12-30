@@ -14,7 +14,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55268028.html](http://blog
 
 ### Forward Throw Frame Kill
 
-- **52 frames consumed**: Forward Dash -> LK~Pinwheel
+- **52 frames consumed**: Forward Dash -> LK\~Pinwheel
 
 - **53 frames consumed**: Neutral Jump Attack -> cr.LK
 

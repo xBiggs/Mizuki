@@ -24,7 +24,7 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos. (Difficult)
 
 - **51 frames consumed**: Neutral Jump -> cr.LK
 
-- **52 frames consumed**: Forward Dash -> LK~Pinwheel
+- **52 frames consumed**: Forward Dash -> LK\~Pinwheel
 
 ### Feng Shui Engine Frame Kill
 
@@ -46,7 +46,7 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos. (Difficult)
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
-| Cancel LK~Pinwheel | Front Guard Lands Cross-up | Both Guard Lands Cross-up | Front Guard Lands Cross-up | Whiff |
+| Cancel LK\~Pinwheel | Front Guard Lands Cross-up | Both Guard Lands Cross-up | Front Guard Lands Cross-up | Whiff |
 | st.LK | Both Guard Lands Cross-up | Both Guard Lands Cross-up | Back Guard Lands Cross-up | Front/Hit Lands Front |
 | st.LP | Both Guard Lands Cross-up | Both Guard Lands Cross-up | Whiff | Front/Hit Lands Front |
 
@@ -56,7 +56,7 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos. (Difficult)
 | --- | --- | --- | --- | --- |
 | st.MP | Front Guard Lands Cross-up | Both Guard Lands Cross-up | Front Guard Lands Cross-up | Whiff |
 
-## Corner MK~Pinwheel Quickrise
+## Corner MK\~Pinwheel Quickrise
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
@@ -80,11 +80,11 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos. (Difficult)
 
 ## Super Combo
 
-- Fuhajin Store -> LK~Release -> HK~Super -> Backdash -> Dash -> Fuhajin Store -> j.LK
+- Fuhajin Store -> LK\~Release -> HK\~Super -> Backdash -> Dash -> Fuhajin Store -> j.LK
 
 ## Safe Jumps
 
-- Midscreen: cr.MK -> LK~Pinwheel -> MK~Super -> Forward Dash x3 -> st.LP -> Neutral Jump Attack
+- Midscreen: cr.MK -> LK\~Pinwheel -> MK\~Super -> Forward Dash x3 -> st.LP -> Neutral Jump Attack
 
 - Midscreen: Ultra 2 -> st.HP (Far) -> Forward Jump Attack (4F safe jump)
 
@@ -106,17 +106,17 @@ Midscreen: Fuhajin Store Ultra 2 can be integrated into combos. (Difficult)
 
 - Midscreen Possible: Cross-up j.LK -> cl.MK (1-hit) -> Fuhajin Store -> Ultra 2
 
-- LK~Fuhajin Store -> Release hits
+- LK\~Fuhajin Store -> Release hits
 
-- cr.HP -> MK~Fuhajin -> Release hits on wakeup
+- cr.HP -> MK\~Fuhajin -> Release hits on wakeup
 
-- MK~Fuhajin Store -> LK~Pinwheel -> Release hits on wakeup
+- MK\~Fuhajin Store -> LK\~Pinwheel -> Release hits on wakeup
 
 ## Personal Notes
 
-- Counter-Hit cr.MP -> Slight walk st.LK -> cr.MP -> HK~Pinwheel
+- Counter-Hit cr.MP -> Slight walk st.LK -> cr.MP -> HK\~Pinwheel
 
-- Counter-Hit st.MP (Far) -> cr.LK -> MK~Pinwheel
+- Counter-Hit st.MP (Far) -> cr.LK -> MK\~Pinwheel
 
 ## Meaty Jab Combos
 

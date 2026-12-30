@@ -23,7 +23,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267070.html](http://blog
 
 - **51 frames consumed**: Neutral Jump -> cr.LK
 
-- **52 frames consumed**: Forward Dash -> LK~Pinwheel
+- **52 frames consumed**: Forward Dash -> LK\~Pinwheel
 
 ### Feng Shui Engine Frame Kill
 
@@ -45,7 +45,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267070.html](http://blog
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
-| Cancel LK~Pinwheel | Front Guard Lands Front | Whiff | Whiff | Whiff |
+| Cancel LK\~Pinwheel | Front Guard Lands Front | Whiff | Whiff | Whiff |
 
 ### Delayed Wakeup
 
@@ -53,7 +53,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267070.html](http://blog
 | --- | --- | --- | --- | --- |
 | st.MP | Front Guard Lands Front | Whiff | Whiff | Whiff |
 
-## Corner MK~Pinwheel Quickrise
+## Corner MK\~Pinwheel Quickrise
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
@@ -87,10 +87,10 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267070.html](http://blog
 
 ## Midscreen Combos
 
-- MK~Fuhajin Store -> Release hits
+- MK\~Fuhajin Store -> Release hits
 
 ## Personal Notes
 
-- LK~Pinwheel -> Focus Dash -> st.LK -> st.LP -> cr.HP -> HK~Pinwheel
+- LK\~Pinwheel -> Focus Dash -> st.LK -> st.LP -> cr.HP -> HK\~Pinwheel
 
-- Counter-Hit st.MP (Far) -> cr.LK -> MK~Pinwheel
+- Counter-Hit st.MP (Far) -> cr.LK -> MK\~Pinwheel

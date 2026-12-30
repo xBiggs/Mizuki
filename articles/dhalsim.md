@@ -6,7 +6,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/55267071.html](http://blog
 
 ## Tips
 
-Midscreen: Ultra 2 connects from low-altitude LK~Divekick
+Midscreen: Ultra 2 connects from low-altitude LK\~Divekick
 
 ## Corner Forward Throw
 
@@ -20,7 +20,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick
 
 - **51 frames consumed**: Neutral Jump -> cr.LK
 
-- **52 frames consumed**: Forward Dash -> LK~Pinwheel
+- **52 frames consumed**: Forward Dash -> LK\~Pinwheel
 
 - **53 frames consumed**: Neutral Jump Attack -> st.LK
 
@@ -40,9 +40,9 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick
 
 ## Safe Jumps
 
-- Midscreen: cr.MK -> LK~Pinwheel -> MK~Super -> Forward Jump Attack -> st.MP (Far) -> j.HK. Super Combo not possible.
+- Midscreen: cr.MK -> LK\~Pinwheel -> MK\~Super -> Forward Jump Attack -> st.MP (Far) -> j.HK. Super Combo not possible.
 
-- Midscreen: EX~Pinwheel (Ground Hit) -> j.HK. Same as above.
+- Midscreen: EX\~Pinwheel (Ground Hit) -> j.HK. Same as above.
 
 - Midscreen: cr.HK -> Ultra 1 -> Forward Jump Attack 5F safe jump
 
@@ -52,7 +52,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick
 
 - Forward Throw -> Parry -> Neutral Jump Attack. Super Combo not possible.
 
-- EX~Pinwheel (Ground Hit) -> nj.HK. Same as above.
+- EX\~Pinwheel (Ground Hit) -> nj.HK. Same as above.
 
 - cr.HK -> Ultra 1 -> Neutral Jump Attack 5F safe jump
 
@@ -62,14 +62,14 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick
 
 ## Midscreen Combos
 
-- LK/MK~Fuhajin Store -> Release hits.
+- LK/MK\~Fuhajin Store -> Release hits.
 
-- j.HK -> cr.HP -> MK~Fuhajin Store -> Release can hit on wakeup; in that case, the situation after Medium Fireball guard with Forward Dash x2 is +2F.
+- j.HK -> cr.HP -> MK\~Fuhajin Store -> Release can hit on wakeup; in that case, the situation after Medium Fireball guard with Forward Dash x2 is +2F.
 
-- At midscreen, MK~Fuhajin Store -> LK~Pinwheel -> Release hits on wakeup, but is even with Forward Dash x2.
+- At midscreen, MK\~Fuhajin Store -> LK\~Pinwheel -> Release hits on wakeup, but is even with Forward Dash x2.
 
 ### Midscreen Ultra Possible:
 
-- HK~Pinwheel -> FADC -> cl.MK (1-hit) -> Fuhajin Store -> Ultra 2
+- HK\~Pinwheel -> FADC -> cl.MK (1-hit) -> Fuhajin Store -> Ultra 2
 
 - j.HK -> cl.MP -> Fuhajin Store -> Ultra 2 is possible.

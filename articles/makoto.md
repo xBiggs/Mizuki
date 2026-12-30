@@ -6,7 +6,7 @@ Source: [http://blog.livedoor.jp/mizuki_0127/archives/54988376.html](http://blog
 
 ## Tips
 
-Midscreen: Ultra 2 connects from low-altitude LK~Divekick
+Midscreen: Ultra 2 connects from low-altitude LK\~Divekick
 
 ## Corner Forward Throw
 
@@ -28,7 +28,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick
 
 - **51 frames consumed**: Neutral Jump -> cr.LK
 
-- **52 frames consumed**: Forward Dash -> LK~Pinwheel
+- **52 frames consumed**: Forward Dash -> LK\~Pinwheel
 
 - **60 frames consumed**: Fuhajin Store -> Fuhajin Store or Back Dash -> Forward Dash -> cr.LP
 
@@ -54,7 +54,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
-| Cancel LK~Pinwheel | Front Guard Lands Cross-up | Back Guard Lands Cross-up | Front Guard Lands Cross-up | Whiff |
+| Cancel LK\~Pinwheel | Front Guard Lands Cross-up | Back Guard Lands Cross-up | Front Guard Lands Cross-up | Whiff |
 | st.LK | Front Guard Lands Front | Back Guard Lands Cross-up | Both Guard Lands Cross-up | Front Guard Lands Front |
 | st.LP | Both Guard Lands Cross-up | Back Guard Lands Cross-up | Whiff | Front Guard Lands Front |
 | Forward Dash | Both Guard Lands Front | Whiff | Whiff | Whiff |
@@ -67,7 +67,7 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick
 | st.MP | Front Guard Lands Front | Back Guard Lands Cross-up | Front Guard Lands Cross-up | Whiff |
 | Cancel Fuhajin Store -> Forward Dash | Both Guard Lands Cross-up | Back Guard Lands Cross-up | Whiff | Front Guard Lands Front |
 
-## Corner MK~Pinwheel Quickrise
+## Corner MK\~Pinwheel Quickrise
 
 | Frame Kill | j.LK | j.MK | j.HK | j.HP |
 | --- | --- | --- | --- | --- |
@@ -77,9 +77,9 @@ Midscreen: Ultra 2 connects from low-altitude LK~Divekick
 
 ✓ For those without Tech, you can handle it by using a jump attack from the above consumption followed by a Neutral Jump -> cr.MP consumption.
 
-Example: MK~Pinwheel -> cr.LK -> Forward Jump -> cr.MP -> j.HK becomes a Front Guard Lands Cross-up for those without Tech.
+Example: MK\~Pinwheel -> cr.LK -> Forward Jump -> cr.MP -> j.HK becomes a Front Guard Lands Cross-up for those without Tech.
 
-## Corner HK~Pinwheel
+## Corner HK\~Pinwheel
 
 - Quickrise: st.LP -> j.LK (Both Guard Lands Front)
 
@@ -89,7 +89,7 @@ Example: MK~Pinwheel -> cr.LK -> Forward Jump -> cr.MP -> j.HK becomes a Front G
 
 ## Corner Fuhajin
 
-- No Tech: Fuhajin Store x1 or LK~Release -> nj.HK -> cr.MK -> j.HK
+- No Tech: Fuhajin Store x1 or LK\~Release -> nj.HK -> cr.MK -> j.HK
 
 - No Tech: Fuhajin Store x2 -> nj.HK -> Dash -> j.HK
 
@@ -103,17 +103,17 @@ Example: MK~Pinwheel -> cr.LK -> Forward Jump -> cr.MP -> j.HK becomes a Front G
 
 ## Super Combo
 
-- Fuhajin Store -> LK~Release -> HK~Super -> Dash x4 -> j.LK (Lands Front)
+- Fuhajin Store -> LK\~Release -> HK\~Super -> Dash x4 -> j.LK (Lands Front)
 
-- Fuhajin Store -> LK~Release -> HK~Super -> Backdash -> Fuhajin Store -> Dash -> j.LK (Lands Front)
+- Fuhajin Store -> LK\~Release -> HK\~Super -> Backdash -> Fuhajin Store -> Dash -> j.LK (Lands Front)
 
-- Fuhajin Store -> LK~Release -> HK~Super -> Backdash -> Feng Shui Engine -> Forward Air Jump -> j.LK (Lands Front)
+- Fuhajin Store -> LK\~Release -> HK\~Super -> Backdash -> Feng Shui Engine -> Forward Air Jump -> j.LK (Lands Front)
 
-- cr.HP -> LK~Pinwheel -> HK~Super -> Dash -> LK~Pinwheel -> Dash x2 -> j.HK
+- cr.HP -> LK\~Pinwheel -> HK\~Super -> Dash -> LK\~Pinwheel -> Dash x2 -> j.HK
 
 ## Safe Jumps
 
-- Midscreen: cr.HK -> st.LP -> j.HK. Beats EX~Grab, but loses to Ultra.
+- Midscreen: cr.HK -> st.LP -> j.HK. Beats EX\~Grab, but loses to Ultra.
 
 - Midscreen: cr.HK -> Ultra 1 -> Forward Jump Attack 5F safe jump
 
@@ -125,11 +125,11 @@ Example: MK~Pinwheel -> cr.LK -> Forward Jump -> cr.MP -> j.HK becomes a Front G
 
 ### Corner
 
-- Forward Throw -> Dash -> Fuhajin Store -> Neutral Jump Attack. 4F safe jump. Loses to EX~Grab.
+- Forward Throw -> Dash -> Fuhajin Store -> Neutral Jump Attack. 4F safe jump. Loses to EX\~Grab.
 
-- Forward Throw -> Fuhajin Store -> Dash -> Neutral Jump Attack. Beats EX~Grab, but loses to Ultra.
+- Forward Throw -> Fuhajin Store -> Dash -> Neutral Jump Attack. Beats EX\~Grab, but loses to Ultra.
 
-- Fuhajin Store -> Fuhajin Store -> Neutral Jump Attack. 4F safe jump. Loses to EX~Grab.
+- Fuhajin Store -> Fuhajin Store -> Neutral Jump Attack. 4F safe jump. Loses to EX\~Grab.
 
 - cr.HK -> Ultra 1 -> Neutral Jump Attack 5F safe jump
 
@@ -141,15 +141,15 @@ Against opponent's first hit crouching guard, the situation after Forward Dash x
 
 ## Midscreen Combos
 
-- MK~Fuhajin -> Release hits
+- MK\~Fuhajin -> Release hits
 
-- cr.HP -> MK~Fuhajin Store -> Release hits on wakeup
+- cr.HP -> MK\~Fuhajin Store -> Release hits on wakeup
 
-- MK~Fuhajin Store -> LK~Pinwheel -> Release hits on wakeup
+- MK\~Fuhajin Store -> LK\~Pinwheel -> Release hits on wakeup
 
 ## Personal Notes
 
-- Counter-Hit st.MP (Far) -> cr.LK -> MK~Pinwheel
+- Counter-Hit st.MP (Far) -> cr.LK -> MK\~Pinwheel
 
 ## Meaty Jab Combos
 
